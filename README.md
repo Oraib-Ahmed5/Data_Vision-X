@@ -1,35 +1,67 @@
-# ◆ DATA VISION X — Smart Dataset Builder, Data Quality & Visualization Platform
+# 🚀 DataVision X
+### Smart Data Analysis & Visualization Platform
 
-**DATA VISION X** is a black-and-orange Data Analytics & Quality Inspection platform built with **Python, Streamlit, Pandas, NumPy, Plotly, Matplotlib, Seaborn, and Openpyxl**.
+**DataVision X** is an intelligent data analysis and visualization platform designed to transform raw data into meaningful insights through interactive dashboards, advanced charts, and statistical analysis.
 
-## Project Structure
+## ✨ Key Features
+- 📂 Upload datasets (CSV & Excel).
+- 📊 Automatic data visualization.
+- 📈 Interactive charts and dashboards.
+- 🔍 Explore patterns, trends, and relationships.
+- 🧹 Detect missing values and duplicate records.
+- 📉 Statistical data summaries.
+- 🎨 Modern and user-friendly interface.
 
-```text
-project/
-├── app.py                  # Main Streamlit entry point
-├── requirements.txt        # Python dependencies
-├── README.md               # Documentation
-├── .streamlit/config.toml  # Dark black & orange theme
-├── assets/
-│   └── style.css           # Custom black-and-orange dashboard styling
-├── components/
-│   ├── sidebar.py          # Fixed left navigation
-│   ├── dashboard.py        # Overview dashboard
-│   └── metrics.py          # KPI cards & status badges
-└── modules/
-    ├── dataset_builder.py  # Create Dataset from scratch
-    ├── dataset_upload.py   # Upload CSV & Excel (.xlsx)
-    ├── data_quality.py     # Missing, Duplicates, Invalid, IQR Outliers, Consistency
-    ├── data_cleaning.py    # Preview Before/After & restore original
-    ├── data_analysis.py    # Descriptive statistics & observations
-    ├── visualizations.py   # 10 interactive charts + recommendations
-    └── export.py           # CSV, Excel, Quality Report & Stats exports
+## 🛠️ Technologies
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+
+## 🎯 Project Goals
+- Simplify the data analysis process.
+- Convert complex datasets into clear visual insights.
+- Support data-driven decision-making.
+- Make data exploration accessible and efficient.
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
 ```
 
-## Windows Installation & Execution
+Navigate to the project folder:
 
-```powershell
-cd c:\Users\Acer\Desktop\first_senior_semester\social.media\project
+```bash
+cd DataVision-X
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
-streamlit run app.py
 ```
+
+Run the application:
+
+```bash
+python -m streamlit run app.py
+```
+
+## 💡 Why DataVision X?
+
+DataVision X combines data analytics, automation, and interactive visualization in one platform, making data analysis easier, faster, and smarter.
+
+## 👩‍💻 Developer
+**Oraib Ahmed**
+
+---
+
+⭐ If you find this project interesting, don't forget to give it a star!
+
+**DataVision X — Turn Data Into Intelligence.**
