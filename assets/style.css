@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+    --bg-black: #080808;
+    --bg-card: #111111;
+    --border-gray: #242424;
+    --orange-primary: #FF7900;
+    --orange-secondary: #FF9A24;
+    --text-white: #FFFFFF;
+    --text-muted: #9CA3AF;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-black);
+    color: var(--text-white);
+}
+
+.stApp {
+    background-color: #080808;
+}
+
+#MainMenu, footer { visibility: hidden; }
+header[data-testid="stHeader"] {
+    background: rgba(8, 8, 8, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #0D0D0D;
+    border-right: 1px solid #242424;
+}
+
+/* Cards */
+.dvx-card {
+    background-color: #111111;
+    border: 1px solid #242424;
+    border-radius: 14px;
+    padding: 1.15rem 1.3rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dvx-card:hover {
+    border-color: rgba(255, 121, 0, 0.55);
+    box-shadow: 0 0 20px rgba(255, 121, 0, 0.08);
+}
+
+/* KPI Card */
+.dvx-kpi {
+    background: linear-gradient(180deg, #141414 0%, #111111 100%);
+    border: 1px solid #242424;
+    border-top: 3px solid #FF7900;
+    border-radius: 14px;
+    padding: 1rem 1.15rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.dvx-kpi:hover {
+    transform: translateY(-2px);
+    border-color: #FF9A24;
+}
+
+.dvx-kpi-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #9CA3AF;
+    margin-bottom: 0.35rem;
+}
+
+.dvx-kpi-value {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    line-height: 1.15;
+}
+
+.dvx-kpi-sub {
+    font-size: 0.75rem;
+    color: #FF9A24;
+    margin-top: 0.3rem;
+}
+
+/* Status Badges */
+.dvx-status-good {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(34, 197, 94, 0.15);
+    color: #4ADE80;
+    border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+.dvx-status-warn {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(255, 121, 0, 0.15);
+    color: #FF9A24;
+    border: 1px solid rgba(255, 121, 0, 0.45);
+}
+
+.dvx-status-crit {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(239, 68, 68, 0.15);
+    color: #F87171;
+    border: 1px solid rgba(239, 68, 68, 0.45);
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg, #FF7900, #FF9A24);
+    color: #080808;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    padding: 0.48rem 1rem;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    box-shadow: 0 0 18px rgba(255, 121, 0, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 6px;
+    background: #111111;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid #242424;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    color: #9CA3AF;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    background: rgba(255, 121, 0, 0.18) !important;
+    color: #FF9A24 !important;
+    border: 1px solid rgba(255, 121, 0, 0.45);
+}
