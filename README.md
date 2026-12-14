@@ -32,7 +32,7 @@
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone(https://github.com/Oraib-Ahmed5/Data_Vision-X.git)
 ```
 
 Navigate to the project folder:
